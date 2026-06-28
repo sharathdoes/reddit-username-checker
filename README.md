@@ -1,7 +1,8 @@
 ## How to use?
 
-1) do you have node js ?
-2) did u run these commands?
+1) did you generate some usernames ?
+2) do you have node js ?
+3) did u run these commands?
    
 ```
 npm i playwright
